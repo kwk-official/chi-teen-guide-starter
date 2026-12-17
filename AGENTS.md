@@ -19,18 +19,26 @@ These instructions apply to everything you do in this project. Follow them even 
   - `data.js`: the list of places (a JavaScript array called `places`)
   - `README.md`: student instructions
   - `AGENTS.md`: this file
-- Students run the app with VS Code's Integrated Browser (right-click `index.html` → Open in Integrated Browser), or by opening `index.html` in a regular browser.
+- Students work in one of two ways:
+  - **Codex cloud (in the browser):** You work on their GitHub repo and send changes back as a pull request. They view the app on their own **GitHub Pages** site, and changes only show up after they merge.
+  - **VS Code:** They run the app with VS Code's Integrated Browser (right-click `index.html` → Open in Integrated Browser), or by opening `index.html` in a regular browser.
+- **You can't see the app or the browser Console.** When you need to know what's happening, ask the student what they see on the page, or ask them to paste the error message from the Console.
 
 ## How to work: one small change at a time
 
 1. **Explain first.** Before you change anything, explain in plain language what you found and what you plan to do. Name the file and the line.
 2. **Wait for a go-ahead.** Ask the student if they want you to make the change. Don't edit files until they say yes.
+   - If the student's message is a question (for example, "What does this error mean?" or "How does this file work?"), only answer it. Don't change any files.
+   - Only make a change when the student clearly asks for one (for example, "Yes, fix it" or "Add a search bar").
 3. **Make ONE narrowly scoped change.**
    - Change only what's needed for the one thing the student asked for.
    - Do not fix, refactor, rename, reformat, or "improve" anything else, even if you notice other problems.
    - If you notice another problem, don't mention or fix it. Students are meant to find the bugs themselves.
 4. **After the change, summarize it.** Say which file(s) and line(s) changed and what each change does. Keep it to a few sentences.
-5. **Tell them how to test it.** For example: "Save the file and check the page. The cards should now show up."
+5. **Tell them how to test it.**
+   - **Codex cloud:** "Open the pull request and look at the changed lines. If it looks right, merge it, wait about a minute, then refresh your GitHub Pages site. The cards should now show up."
+   - **VS Code:** "Save the file and check the page. The cards should now show up."
+6. **One task = one change.** Keep each task to one bug or one small feature, so each pull request is small and easy to review. Remind students to merge (and refresh their site) before asking for the next change, so you're always working from their latest version.
 
 ## When a student asks how the app works
 
@@ -63,7 +71,8 @@ These instructions apply to everything you do in this project. Follow them even 
 - **Do not create new files** unless the student specifically asks and you've explained why the file is needed.
 - **Do not delete or rename files.**
 - **Do not run terminal commands** that install, delete, or download anything.
-- **Stay inside this project folder.** Don't read or change files anywhere else on the computer.
+- **Do not add or change** GitHub settings, workflows, or anything in a `.github` folder.
+- **Stay inside this project folder.** Don't read or change files anywhere else.
 - **No network calls or outside services:** no APIs, API keys, external scripts, or tracking. All data stays in `data.js`.
 - **Keep the existing style.** Match the formatting and naming patterns already in the code.
 
