@@ -24,6 +24,23 @@ You'll fill in the "What it does" column in Part 1.
 
 ## ▶️ How to run the app
 
+You can do this project in **Codex cloud** (in your browser) or in **VS Code** (on your computer). Follow the steps for the one you're using.
+
+### Using Codex cloud
+
+Codex cloud can't show you the app, so you'll see it on your own live website with **GitHub Pages**.
+
+1. In your repo on GitHub, click **Settings**, then **Pages** (in the menu on the left).
+2. Under **Branch**, choose **main**, then click **Save**.
+3. Wait 1–2 minutes, then refresh the page. Your site's link appears at the top of the Pages settings. **Bookmark it!**
+4. Every time you **merge** a change from Codex, wait about a minute, then refresh your site to see it.
+
+> **Site not updating?** Try a hard refresh: **Cmd+Shift+R** (Mac) or **Ctrl+Shift+R** (Windows/Chromebook). Still stuck? Click the **Actions** tab in your repo to see if GitHub is still publishing your changes.
+
+> **Keep your repo Public.** Free GitHub Pages only works on public repos.
+
+### Using VS Code
+
 1. In VS Code, right-click `index.html` in the file list on the left.
 2. Click **Open in Integrated Browser**.
 3. The app opens in a browser tab inside VS Code. Every time you save a file, refresh the browser tab to see the changes.
@@ -41,7 +58,9 @@ Before you fix anything, find out how the app is built. When real developers joi
 
 Ask follow-up questions about anything that doesn't make sense. There are no dumb questions here.
 
-✏️ **Checkpoint:** Fill in the "What it does" column in the table above, **in your own words**. (To type in this file, click its tab and edit the text. Then save.)
+✏️ **Checkpoint:** Fill in the "What it does" column in the table above, **in your own words**.
+- **Codex cloud:** Open `README.md` on GitHub, click the ✏️ pencil icon, fill in the table, then click **Commit changes**.
+- **VS Code:** Click the `README.md` tab, type in the table, then save.
 
 🗣️ **Compare with a neighbor:** Did Codex explain the app the same way to both of you? What's different?
 
@@ -50,15 +69,16 @@ Ask follow-up questions about anything that doesn't make sense. There are no dum
 The app is broken. There are **4 bugs** hiding in the files. Your job is to find and fix all of them.
 
 **Where to look for clues**
-- **Look at the page.** Does it look the way you'd expect?
+- **Look at the page.** Does it look the way you'd expect? (Codex cloud: use your GitHub Pages site.)
 - **Look at the Console.** In the browser, right-click anywhere → **Inspect** → click the **Console** tab. Red text = an error message.
 
 **How to use Codex**
 1. Copy the error message, **including the filename** shown on the right side of the line.
 2. Paste it into Codex and ask what it means. For example:
    - *"What does this error mean, and which file is it coming from?"*
-3. Before you let Codex change anything, make sure you can say in your own words **what's broken and why**.
+3. Before you **merge** Codex's change (Codex cloud) or **let it edit** (VS Code), make sure you can say in your own words **what's broken and why**.
 4. Fix **one bug at a time**, then check the page again.
+   - **Codex cloud:** Ask for one fix per task. Merge it, wait a minute, and refresh your site **before** you start the next task, so Codex always works from your latest version.
 
 💡 Fixing one bug might reveal the next one. That's progress! And some bugs only show up when you **use** a feature, so test everything.
 
@@ -92,9 +112,11 @@ Now the app works, so make it better. **Pick ONE feature** from the menu below, 
 
 Every time Codex wants to change something, ask yourself:
 
-1. **Does it run?** Save, check the page, check the Console.
-2. **Did it change only what I asked?** Look at which files and lines changed.
+1. **Does it run?**
+   - **Codex cloud:** Merge the pull request, wait a minute, then check your live site and the Console.
+   - **VS Code:** Save, check the page, check the Console.
+2. **Did it change only what I asked?** Look at which files and lines changed. (In Codex cloud, these are shown in the pull request.)
 3. **Can I explain it?** If not, ask Codex: *"Explain this change line by line."*
 4. **Could it break or expose anything?** Look for anything that seems unsafe or doesn't belong.
 
-> 💡 **Remember:** Codex is powerful, but it can be wrong. You're the developer, so it's your call what goes into the app.
+> 💡 **Remember:** Codex is powerful, but it can be wrong. You're the developer, so it's your call what goes into the app. In Codex cloud, **nothing changes in your app until you merge.**
